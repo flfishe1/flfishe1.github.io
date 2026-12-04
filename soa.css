@@ -1,0 +1,299 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #17253a;
+  background-color: #662a2c;
+}
+#wrapper {
+       background-color:#090C7E;
+       background-image: linear-gradient(to bottom, #FFFFFF, #090c7e);
+}
+h1, h2, p {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.125rem;
+}
+
+header a {
+       text-decoration: none;
+}
+
+header a:link {
+       color: #FFFFFF;
+}
+
+header a:visited {
+       color:#FFFFFF
+}
+header a:hover {
+       color:#90C7E3
+}
+
+nav {
+       font-size: 120%;
+       font-weight: bold;
+       padding: 0;
+       text-align: center;
+}
+nav li{
+       border-bottom: 1px solid #000033;
+}
+
+nav ul {
+       list-style-type: none;
+       margin: 0;
+       padding-left: 0;
+       font-size: 1.2em;
+}
+nav a { transition: color 3s ease-out;}
+nav a:link {
+       color:#5c7fa3
+}
+nav a:visited {
+       color:#344873
+}
+
+nav a:hover {
+
+       color: #9c1414
+}
+
+.site-header,
+.conference-nav,.history-panel,
+.resources section,
+.site-footer {
+  padding: 1rem;
+  border: 1px solid #b5c1d1;
+  border-radius: 0.5rem;
+  background-color: #fff;
+}
+
+.site-header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.account-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.site-header .account-button {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  background-color: #662a2c;
+  color: white;
+  text-decoration: none;
+}
+
+.site-header .account-button:hover,
+.site-header .account-button:focus-visible {
+  background-color: #4e2022;
+  color: white;
+}
+
+.logo-placeholder,
+.photo-placeholder,.site-logo {
+  display: grid;
+  place-items: center;
+  background-color: #e7edf6;
+}
+
+.logo-placeholder {
+  width: 5rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.signup {
+  max-width: 10rem;
+  padding: 0.75rem;
+  border: 1px solid #b5c1d1;
+  border-radius: 0.5rem;
+}
+
+.page-layout {
+  display: grid;
+  grid-template-columns: minmax(11rem, 1fr) minmax(0, 3fr) minmax(10rem, 1fr);
+  gap: 1rem;
+  column-gap: 2rem;
+  margin-block: 1rem;
+}
+
+.conference-nav ul {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.conference-nav a {
+  color: #174680;
+}
+.photo-placeholder {
+  aspect-ratio: 1;
+  padding: 1rem;
+  text-align: center;
+}
+
+.resources .resource-button {
+  display: block;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: #662a2c;
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+
+.resources .resource-button:hover {
+  background-color: #4e2022;
+}
+
+.resources .resource-button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+calendar-frame {
+  margin-top: 1rem;
+  overflow-x: auto;
+}
+
+.calendar-frame iframe {
+  display: block;
+  width: 100%;
+  min-width: 500px;
+  height: 650px;
+  border: 0;
+}
+
+.history-video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin-top: 0.75rem;
+}
+.bishop-profile {
+  margin-top: 1.5rem;
+}
+
+.bishop-profile img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-block: 0.75rem;
+}
+.contact-panel {
+  margin-block: 1rem;
+  padding: 1rem;
+  border: 1px solid #b5c1d1;
+  border-radius: 0.5rem;
+  background-color: #fff;
+}
+
+.contact-table-wrap {
+  overflow-x: auto;
+}
+
+.contact-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.contact-table caption {
+  padding-block: 0.5rem;
+  text-align: left;
+}
+
+.contact-table th,
+.contact-table td {
+  padding: 0.75rem;
+  border: 1px solid #b5c1d1;
+  text-align: left;
+  vertical-align: top;
+}
+
+.contact-table thead {
+  background-color: #662a2c;
+  color: #fff;
+}
+
+.contact-table tbody tr:nth-child(even) {
+  background-color: #f4f6fa;
+}
+.site-footer {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid #b5c1d1;
+  border-radius: 0.5rem;
+  background-color: #fff;
+  text-align: center;
+}
+
+table {
+       border:2px solid #3399cc;
+       border-collapse: collapse;
+} 
+
+td, th {
+       padding:.5em;
+       border: 2px solid #e2ecf0;
+}
+td {text-align: center;}
+
+.text {text-align: left;}
+
+tr:nth-of-type(odd) {background-color: #a7def3;}
+
+form {
+       display: flex;
+       flex-direction: column;
+       flex-wrap: nowrap;
+}
+input,
+textarea {
+       margin-bottom: .5em;
+}
+
+#homehero {
+       background-repeat: no-repeat;
+       background-size: 100% 100%;
+}
+@media (max-width: 1024px) {
+  #wrapper {
+              margin:auto;
+              width: 80%;
+              border: 1px solid #002171;
+              box-shadow: 3px 3px 3px #002171;
+       }
+       nav {
+              text-align: left;
+              padding-left: 1em;}
+
+      
+  .site-header {
+    justify-items: center;
+  }
+ }
