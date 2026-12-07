@@ -175,7 +175,7 @@ nav a:hover {
   outline-offset: 3px;
 }
 
-calendar-frame {
+.calendar-frame {
   margin-top: 1rem;
   overflow-x: auto;
 }
@@ -183,7 +183,6 @@ calendar-frame {
 .calendar-frame iframe {
   display: block;
   width: 100%;
-  min-width: 500px;
   height: 650px;
   border: 0;
 }
@@ -284,7 +283,7 @@ textarea {
 @media (max-width: 1024px) {
   #wrapper {
               margin:auto;
-              width: 80%;
+              width: 100%;
               border: 1px solid #002171;
               box-shadow: 3px 3px 3px #002171;
        }
@@ -297,3 +296,51 @@ textarea {
     justify-items: center;
   }
  }
+
+@media (max-width: 48rem) {
+  body {
+    padding: 0.75rem;
+  }
+
+  .site-header,
+  .page-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+    overflow-wrap: anywhere;
+  }
+
+  .site-header img,
+  .page-layout img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .site-logo {
+    width: 5rem;
+  }
+
+  .account-links {
+    justify-content: center;
+  }
+
+  nav {
+    padding: 0;
+    text-align: center;
+  }
+
+  nav a {
+    display: block;
+    padding: 0.5rem;
+  }
+
+  .contact-panel {
+    overflow-wrap: anywhere;
+  }
+
+  input,
+  select,
+  textarea {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
